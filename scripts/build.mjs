@@ -256,6 +256,15 @@ ${body}
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<!-- Default Statcounter code for Backyard Chicken Lab http://backyardchickenlab.com -->
+<script type="text/javascript">
+var sc_project=13381838;
+var sc_invisible=1;
+var sc_security="90dae689";
+</script>
+<script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank"><img class="statcounter" src="https://c.statcounter.com/13381838/0/90dae689/1/" alt="Web Analytics Made Easy - Statcounter" referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 </body>
 </html>`;
 }

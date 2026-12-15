@@ -3,7 +3,7 @@ title: "Privacy Policy"
 h1: "Privacy policy"
 description: "How Backyard Chicken Lab handles your information: newsletter sign-ups, affiliate links, fonts and analytics."
 ---
-This page explains what information Backyard Chicken Lab collects and how it is used. Last updated December 14, 2026.
+This page explains what information Backyard Chicken Lab collects and how it is used. Last updated December 15, 2026.
 
 ## Newsletter
 
@@ -19,7 +19,9 @@ Pages load fonts from Google Fonts, so your browser sends Google a request that 
 
 ## Analytics
 
-This site does not currently use analytics. If that changes, this page will say which service we use. We do not sell personal information.
+This site uses Statcounter to see how many people visit and which pages they read. Statcounter records details such as the date and time of your visit, your IP address, browser, operating system, screen resolution, the page you viewed and the page that referred you.
+
+Statcounter may also set a cookie called is_unique, which tells it whether you are a first-time or returning visitor. Statcounter says the cookie holds no personal information. You can [refuse Statcounter cookies](https://statcounter.com/about/set-refusal-cookie/) or read its [privacy policy](https://secure.statcounter.com/about/legal/). We do not sell personal information.
 
 ## Contact
 
