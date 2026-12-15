@@ -44,7 +44,7 @@ Johns Creek shows why the bird limit can mislead. Its maximum is 75, but a 100-f
 
 ## A city permit doesn't override your HOA
 
-Ann Arbor's permit form says private restrictions remain enforceable and take precedence, and that a permit is void where those restrictions prohibit chickens. Chandler also tells residents to check with their HOA. Wherever you live, get both answers before spending money.
+Ann Arbor's permit form says private restrictions remain enforceable and take precedence, and that a permit is void where those restrictions prohibit chickens. Chandler also tells residents to check with their HOA. Wherever you live, get both answers before spending money. Our guide to [HOAs and neighbors](/start/chickens-hoa-neighbors/) covers how to ask for approval.
 
 ## Measure before you build
 

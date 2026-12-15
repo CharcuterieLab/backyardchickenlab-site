@@ -38,7 +38,7 @@ Plan on 3 to 4 square feet of coop per hen plus an outdoor run. Size it for grow
 | Pullets (young hens) | Skip the brooder and go straight to the coop | Cost more, especially shipped |
 | Mature hens | No brooder | Hard to confirm they are only about a year old |
 
-That comparison comes from NC State Extension. If you choose chicks, ask for sexed pullets. Arizona says batches sold as pullets are around 95% female, while "straight run" chicks are a roughly even mix of hens and roosters.
+That comparison comes from NC State Extension. If you choose chicks, ask for sexed pullets. Arizona says batches sold as pullets are around 95% female, while "straight run" chicks are a roughly even mix of hens and roosters. See [chicks, pullets or hens](/start/chicks-pullets-or-hens/) for a fuller comparison.
 
 ### 6. Set up before they arrive
 
@@ -78,7 +78,7 @@ Local feed stores mostly sell them in spring. NC State says chicks started in Oc
 
 ### Do I need a rooster?
 
-No. Hens lay without one, and a rooster is only needed for fertile eggs. Many towns ban them.
+No. Hens lay without one, and a rooster is only needed for fertile eggs. Many towns ban them. More in [do you need a rooster](/start/do-you-need-a-rooster/).
 
 ### Can I keep just one chicken?
 

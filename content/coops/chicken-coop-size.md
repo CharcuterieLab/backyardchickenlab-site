@@ -55,7 +55,7 @@ We use 3 to 4 square feet because the Oregon State, Extension Foundation and Min
 | Roost length | 5 to 10 in. per bird (Oregon State) | 20 to 40 in. | 30 to 60 in. |
 | Roost height | About 2 ft off the floor | 2 ft | 2 ft |
 
-Penn State Extension is more generous with nests, advising two for the first four hens. Add ventilation openings that don't blow air straight onto the roost, and cover them so predators can't get in.
+Penn State Extension is more generous with nests, advising two for the first four hens. Add ventilation openings that don't blow air straight onto the roost, and cover them so predators can't get in. Details are in our guides to [nest boxes](/coops/nest-boxes/), [roosts](/coops/chicken-roosts/) and [ventilation](/coops/coop-ventilation/).
 
 ## How to check a ready-made coop
 

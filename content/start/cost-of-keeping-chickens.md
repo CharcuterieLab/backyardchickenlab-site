@@ -70,7 +70,7 @@ NC State Extension uses a higher figure, about a third of a pound a day while la
 
 ### Are backyard eggs cheaper than store eggs?
 
-Rarely. The Extension Foundation says a backyard flock can seldom produce eggs for less than the grocery store charges. Compare the per-dozen figures above with the price of the eggs you buy now.
+Rarely. The Extension Foundation says a backyard flock can seldom produce eggs for less than the grocery store charges. Compare the per-dozen figures above with the price of the eggs you buy now. We work through that in [are backyard eggs cheaper](/start/are-backyard-eggs-cheaper/).
 
 ### How much does a single chicken cost?
 
