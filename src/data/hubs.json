@@ -1,0 +1,517 @@
+[
+  {
+    "slug": "start",
+    "nav": "Start Here",
+    "name": "Start Here",
+    "title": "Backyard Chickens for Beginners: Start Here",
+    "h1": "Backyard chickens for beginners",
+    "intro": "What to know before you buy your first chicks: local rules, real costs, how many birds to get and what to have ready.",
+    "description": "New to backyard chickens? Start here: how to check local rules, what a first flock costs, how many birds to get and what to set up before chicks arrive.",
+    "clusters": [
+      {
+        "id": "first-flock",
+        "name": "Your first flock"
+      },
+      {
+        "id": "costs",
+        "name": "Costs"
+      },
+      {
+        "id": "local-rules",
+        "name": "Local rules"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Am I allowed to keep chickens where I live?",
+        "a": "It depends on your city, county and any homeowners association, so check before you order birds. NC State Extension suggests calling your local animal control or zoning office first. Limits on flock size and bans on roosters are common."
+      },
+      {
+        "q": "Do I need a rooster to get eggs?",
+        "a": "No. Hens lay without one; a rooster is only needed for fertile eggs. NC State Extension says a small flock without a rooster is the best choice for most residential settings."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NC State Extension: Keeping Garden Chickens",
+        "url": "https://content.ces.ncsu.edu/keeping-garden-chickens-in-north-carolina"
+      },
+      {
+        "name": "Extension Foundation: Regulations for Urban Chickens",
+        "url": "https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/"
+      }
+    ],
+    "planned": [
+      "How to start a backyard flock",
+      "How many chickens to start with",
+      "Chicks, pullets or grown hens?",
+      "When to get chicks",
+      "Beginner supplies checklist",
+      "Do you need a rooster?",
+      "Daily, weekly and monthly chicken care",
+      "Chickens and kids: staying safe from Salmonella",
+      "What backyard chickens cost",
+      "Are backyard eggs cheaper than store eggs?",
+      "How to check if you can keep chickens where you live",
+      "HOAs, neighbors and noise"
+    ]
+  },
+  {
+    "slug": "breeds",
+    "nav": "Breeds",
+    "name": "Breeds",
+    "title": "Chicken Breeds for Backyard Flocks: Compare and Choose",
+    "h1": "Chicken breeds for backyard flocks",
+    "intro": "Breed profiles that cover eggs, egg color, temperament, size and climate, so you can match the bird to your yard.",
+    "description": "Backyard chicken breeds compared: egg production, egg color, temperament, size and climate, to help you choose the right birds for your flock.",
+    "clusters": [
+      {
+        "id": "choosing",
+        "name": "Choosing a breed"
+      },
+      {
+        "id": "egg-layers",
+        "name": "Egg layers"
+      },
+      {
+        "id": "dual-purpose",
+        "name": "Dual-purpose breeds"
+      },
+      {
+        "id": "colored-eggs",
+        "name": "Colored and dark eggs"
+      },
+      {
+        "id": "ornamental",
+        "name": "Bantam, crested and ornamental"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which breeds lay the most eggs?",
+        "a": "Breeds selected for egg laying. Mississippi State Extension lists Leghorns, Australorps and sex-links among its egg breeds and says these birds may lay 250 to 300 eggs a year or more."
+      },
+      {
+        "q": "What is a dual-purpose breed?",
+        "a": "One kept for both eggs and meat. Mississippi State Extension lists the Rhode Island Red, Orpington, Plymouth Rock, Wyandotte, Dominique, Brahma and Delaware."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi State Extension: Choosing the Right Breed",
+        "url": "https://extension.msstate.edu/publications/choosing-the-right-breed-for-your-backyard-flock"
+      }
+    ],
+    "planned": [
+      "Breed finder",
+      "Rhode Island Red",
+      "Barred Plymouth Rock",
+      "Buff Orpington",
+      "Wyandotte",
+      "Speckled Sussex",
+      "New Hampshire",
+      "Delaware",
+      "Brahma",
+      "Jersey Giant",
+      "Dominique",
+      "Australorp",
+      "Leghorn",
+      "Sex-link hybrids",
+      "Ameraucana",
+      "Easter Egger",
+      "Marans",
+      "Welsummer",
+      "Silkie",
+      "Cochin",
+      "Polish"
+    ]
+  },
+  {
+    "slug": "coops",
+    "nav": "Coops & Runs",
+    "name": "Coops & Runs",
+    "title": "Chicken Coops and Runs: Size, Building and Predator-Proofing",
+    "h1": "Chicken coops and runs",
+    "intro": "How much space your birds need, how to build or choose a coop, and how to keep predators out of it.",
+    "description": "Chicken coop and run guides: how much space each bird needs, nest boxes and roosts, building a coop, ventilation and predator-proofing.",
+    "clusters": [
+      {
+        "id": "sizing",
+        "name": "Size and layout"
+      },
+      {
+        "id": "building",
+        "name": "Building and placement"
+      },
+      {
+        "id": "predator-proofing",
+        "name": "Predator-proofing"
+      },
+      {
+        "id": "care",
+        "name": "Bedding and upkeep"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much coop space does a chicken need?",
+        "a": "Oregon State Extension says at least 3 square feet per bird if the flock has a run or outdoor area, and 8 to 10 square feet per bird if it does not."
+      },
+      {
+        "q": "How many nest boxes do I need?",
+        "a": "About one for every four birds, according to Oregon State Extension, with each box around 12 inches deep, wide and tall."
+      },
+      {
+        "q": "Does chicken wire keep predators out?",
+        "a": "No. Utah State Extension says chicken wire is not a barrier to predators, because most can tear through it. Stronger hardware cloth is the usual replacement."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Oregon State Extension: Backyard Chicken Coop Design",
+        "url": "https://extension.oregonstate.edu/catalog/pub/ec-1644-backyard-chicken-coop-design"
+      },
+      {
+        "name": "Utah State Extension: Rodents and Backyard Chickens",
+        "url": "https://extension.usu.edu/news_sections/agriculture_and_natural_resources/rodent-chicken"
+      },
+      {
+        "name": "Extension Foundation: Predator Management for Small and Backyard Flocks",
+        "url": "https://poultry.extension.org/articles/poultry-management/predator-management-for-small-and-backyard-poultry-flocks/"
+      }
+    ],
+    "planned": [
+      "How big should a chicken coop be?",
+      "How much run space chickens need",
+      "How many nest boxes you need, and what size",
+      "Roost height, width and spacing",
+      "Types of chicken coops compared",
+      "How to build a chicken coop",
+      "Where to put a chicken coop",
+      "Coop ventilation without drafts",
+      "How to predator-proof a coop and run",
+      "Hardware cloth vs. chicken wire",
+      "Best bedding types for the coop floor",
+      "How to get a coop ready for winter"
+    ]
+  },
+  {
+    "slug": "chicks",
+    "nav": "Chicks & Brooding",
+    "name": "Chicks & Brooding",
+    "title": "Raising Baby Chicks: Brooder Setup and the First 8 Weeks",
+    "h1": "Raising chicks and brooding",
+    "intro": "Brooder setup, temperature, feed and week-by-week care for the first 8 weeks.",
+    "description": "How to raise baby chicks: brooder setup, temperature by week, feed, common problems and care through the first 8 weeks.",
+    "clusters": [
+      {
+        "id": "brooder",
+        "name": "Brooder setup"
+      },
+      {
+        "id": "first-8-weeks",
+        "name": "The first 8 weeks"
+      },
+      {
+        "id": "chick-health",
+        "name": "Chick health"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How warm should a brooder be?",
+        "a": "Penn State Extension recommends 95°F at chick level under the heat source for the first week, then 5°F less each week until you reach normal daily temperature."
+      },
+      {
+        "q": "Can young children hold baby chicks?",
+        "a": "CDC advises that children under 5 should not handle or touch chicks, ducklings or other poultry. Everyone else should wash hands with soap and running water afterward."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Penn State Extension: Brooding of Domestic Fowl",
+        "url": "https://extension.psu.edu/brooding-of-domestic-fowl"
+      },
+      {
+        "name": "CDC: Backyard Poultry",
+        "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html"
+      }
+    ],
+    "planned": [
+      "How to set up a brooder",
+      "Brooder temperature by week",
+      "Heat lamp vs. heating plate",
+      "Bringing chicks home: the first day",
+      "Chick care week by week, 1 to 8",
+      "What to feed baby chicks",
+      "When chicks can go outside",
+      "How to add new chickens to a flock",
+      "Pasty butt in chicks",
+      "Why chicks die, and how to lower the risk"
+    ]
+  },
+  {
+    "slug": "feeding",
+    "nav": "Feeding & Water",
+    "name": "Feeding & Water",
+    "title": "What to Feed Chickens: Feed Types, Treats and Water",
+    "h1": "Feeding and watering chickens",
+    "intro": "Which feed to use at each age, how much to give, which treats are safe, and how to keep water flowing in winter.",
+    "description": "What to feed backyard chickens: feed types by age, how much per day, safe treats, grit and oyster shell, and keeping water from freezing.",
+    "clusters": [
+      {
+        "id": "feed-types",
+        "name": "Feed types"
+      },
+      {
+        "id": "treats",
+        "name": "Treats and scraps"
+      },
+      {
+        "id": "water",
+        "name": "Water"
+      },
+      {
+        "id": "storage",
+        "name": "Storage"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When should I switch to layer feed?",
+        "a": "At about 18 to 20 weeks, or when the first egg is laid, whichever comes first, according to Oregon State Extension."
+      },
+      {
+        "q": "How much does a laying hen eat?",
+        "a": "Roughly a quarter pound of feed a day, according to Alabama Extension."
+      },
+      {
+        "q": "Can chickens eat table scraps?",
+        "a": "In small amounts. Oregon State Extension says to give no more than the birds can clean up in about 20 minutes."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Oregon State Extension: How to Feed Your Laying Hens",
+        "url": "https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens"
+      },
+      {
+        "name": "Alabama Extension: Feeding the Laying Hen",
+        "url": "https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/"
+      }
+    ],
+    "planned": [
+      "What to feed chickens",
+      "Chicken feed by age: starter, grower, layer",
+      "Layer feed explained",
+      "How much to feed a chicken per day",
+      "Grit and oyster shell",
+      "Healthy treats, and how much is too much",
+      "What not to feed chickens",
+      "Can chickens eat kitchen scraps?",
+      "How much water chickens need",
+      "How to keep chicken water from freezing",
+      "How to store feed and keep rodents out"
+    ]
+  },
+  {
+    "slug": "eggs",
+    "nav": "Eggs",
+    "name": "Eggs",
+    "title": "Backyard Chicken Eggs: Laying, Problems and Storage",
+    "h1": "Eggs from your own hens",
+    "intro": "When hens start laying, why they stop, what odd eggs mean, and how to collect and store eggs safely.",
+    "description": "Backyard egg guides: when hens start laying, why they stop, what odd eggs mean, and how to collect, clean and store eggs safely.",
+    "clusters": [
+      {
+        "id": "laying",
+        "name": "Laying"
+      },
+      {
+        "id": "problems",
+        "name": "Egg problems"
+      },
+      {
+        "id": "storage",
+        "name": "Collecting and storage"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When do hens start laying?",
+        "a": "Most pullets start between 18 and 22 weeks, depending on breed, according to University of Arizona Extension."
+      },
+      {
+        "q": "Why do hens lay less in fall and winter?",
+        "a": "Shorter days and molting. University of Arizona Extension says 14 to 16 hours of light supports the best laying, and that most adult hens molt once a year, usually around fall."
+      },
+      {
+        "q": "Should I wash fresh eggs?",
+        "a": "CDC says not to wash warm, fresh eggs, because colder water can pull bacteria into the egg. Collect eggs often and refrigerate them."
+      }
+    ],
+    "sources": [
+      {
+        "name": "University of Arizona Extension: Nine Common Reasons Your Hens Aren't Laying",
+        "url": "https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying"
+      },
+      {
+        "name": "CDC: Backyard Poultry",
+        "url": "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html"
+      }
+    ],
+    "planned": [
+      "When do chickens start laying?",
+      "How many eggs a hen lays",
+      "How daylight affects laying",
+      "Egg color by breed",
+      "Why hens stop laying",
+      "Soft, thin and odd-shaped eggs",
+      "How to stop hens eating eggs",
+      "Broody hens: what to do",
+      "How to collect and clean eggs",
+      "How to store fresh eggs"
+    ]
+  },
+  {
+    "slug": "health",
+    "nav": "Health & Problems",
+    "name": "Health & Problems",
+    "title": "Chicken Health: Illnesses, Pests and Predators",
+    "h1": "Chicken health and problems",
+    "intro": "How to spot a sick bird, deal with pests and predators, and know when to call a vet.",
+    "description": "Chicken health guides: signs of illness, mites, lice and worms, predator signs, and when to call a vet or report sick birds.",
+    "clusters": [
+      {
+        "id": "illness",
+        "name": "Illnesses"
+      },
+      {
+        "id": "pests",
+        "name": "Pests"
+      },
+      {
+        "id": "predators",
+        "name": "Predators"
+      },
+      {
+        "id": "normal",
+        "name": "Normal changes and vet care"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are signs that a chicken is sick?",
+        "a": "USDA lists low energy, poor appetite, fewer eggs, trouble breathing and greenish, watery diarrhea among the signs. Call a vet if you see them."
+      },
+      {
+        "q": "Who do I call about sick or dying birds?",
+        "a": "Your state veterinarian, or USDA toll-free at 1-866-536-7593."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USDA APHIS: How to Spot Sickness",
+        "url": "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness"
+      }
+    ],
+    "planned": [
+      "Signs of a sick chicken",
+      "Avian flu and backyard flocks",
+      "Coccidiosis",
+      "Marek's disease",
+      "Respiratory illness in chickens",
+      "Egg binding",
+      "Bumblefoot",
+      "Mites and lice",
+      "Worms in chickens",
+      "What killed my chicken? Predator signs",
+      "Molting",
+      "How to find a vet who treats chickens"
+    ]
+  },
+  {
+    "slug": "best",
+    "nav": "Best Picks",
+    "name": "Best Picks",
+    "title": "Best Chicken Coops, Feeders and Gear, Chosen by Research",
+    "h1": "Best picks",
+    "intro": "Research-based buying guides for coops, doors, feeders, waterers and feed. We compare specs and owner feedback; we don't test products hands-on.",
+    "description": "Research-based buying guides for chicken coops, coop doors, feeders, waterers and feed, scored with a published method.",
+    "clusters": [
+      {
+        "id": "housing",
+        "name": "Coops and doors"
+      },
+      {
+        "id": "feed-water",
+        "name": "Feed and water"
+      },
+      {
+        "id": "chicks",
+        "name": "Chicks and brooding"
+      },
+      {
+        "id": "health",
+        "name": "Health and cleaning"
+      }
+    ],
+    "faqs": [],
+    "planned": [
+      "Best chicken coops",
+      "Best automatic chicken coop doors",
+      "Best chicken feeders",
+      "Best heated chicken waterers",
+      "Best layer feed"
+    ],
+    "sources": []
+  },
+  {
+    "slug": "tools",
+    "nav": "Tools",
+    "name": "Tools",
+    "title": "Free Chicken Calculators: Coop Size and Feed",
+    "h1": "Chicken-keeping tools",
+    "intro": "Free calculators for coop size and feed, built on extension guidelines.",
+    "description": "Free backyard chicken calculators: work out the coop and run size your flock needs and how much feed to buy.",
+    "clusters": [
+      {
+        "id": "calculators",
+        "name": "Calculators"
+      }
+    ],
+    "faqs": [],
+    "planned": [
+      "Coop size calculator",
+      "Chicken feed calculator"
+    ],
+    "sources": []
+  },
+  {
+    "slug": "diy",
+    "nav": "DIY",
+    "name": "DIY",
+    "title": "DIY Chicken Projects: Nest Boxes, Roosts and Feeders",
+    "h1": "DIY chicken projects",
+    "intro": "Nest boxes, roosts, feeders and other things you can build for your flock.",
+    "description": "DIY projects for backyard chickens: nest boxes, roosting bars, feeders and dust baths, with materials and sizes.",
+    "clusters": [
+      {
+        "id": "build",
+        "name": "Things to build"
+      },
+      {
+        "id": "printables",
+        "name": "Printables"
+      }
+    ],
+    "faqs": [],
+    "planned": [
+      "DIY nest boxes",
+      "DIY roosting bars",
+      "DIY chicken feeder",
+      "DIY dust bath"
+    ],
+    "sources": []
+  }
+]
