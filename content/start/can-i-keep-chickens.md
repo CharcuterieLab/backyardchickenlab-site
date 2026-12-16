@@ -50,6 +50,8 @@ Ann Arbor's permit form says private restrictions remain enforceable and take pr
 
 Setbacks can shrink a yard quickly. Sketch your lot, mark the property lines and neighboring homes, then draw the required distances. What's left is where the coop can go. Compare it with the [coop](/coops/chicken-coop-size/) and [run](/coops/chicken-run-size/) space your flock needs.
 
+Once you know you can, follow our [step-by-step guide to starting a backyard flock](/start/how-to-start-a-backyard-flock/).
+
 ## Questions
 
 ### What if my city's code doesn't mention chickens?

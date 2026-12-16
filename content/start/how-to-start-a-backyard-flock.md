@@ -46,7 +46,7 @@ Have the brooder, feeder, waterer and starter feed ready before pickup day. Ariz
 
 ### 7. Settle into a routine
 
-Feed and water daily, collect eggs, and shut the birds in at dusk. University of Minnesota Extension advises letting hens out each morning, picking up eggs twice a day and cleaning the coop and pen weekly.
+Feed and water daily, collect eggs, and shut the birds in at dusk. University of Minnesota Extension advises letting hens out each morning, picking up eggs twice a day and cleaning the coop and pen weekly. Our [chicken care schedule](/start/chicken-care-schedule/) breaks that into daily, weekly and seasonal jobs.
 
 ## A timeline from chick to first egg
 
@@ -74,7 +74,7 @@ We combined three extension guides into one calendar. Breeds vary, so treat the 
 
 ### What time of year should I get chicks?
 
-Local feed stores mostly sell them in spring. NC State says chicks started in October or November lay better in their first year than those started in March or April, particularly where winters are mild. Spring is simpler in cold areas because the birds move outside in warmer weather.
+Local feed stores mostly sell them in spring. NC State says chicks started in October or November lay better in their first year than those started in March or April, particularly where winters are mild. Spring is simpler in cold areas because the birds move outside in warmer weather. See [when to get chicks](/start/when-to-get-chicks/) for a month-by-month calendar.
 
 ### Do I need a rooster?
 

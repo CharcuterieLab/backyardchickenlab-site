@@ -64,6 +64,8 @@ Before buying, check:
 - How you'd clean the far corners
 - Roof material and ventilation
 
+Would you rather build one? Our [coop building guide](/coops/how-to-build-a-chicken-coop/) gives the sizes and sheet materials to plan around.
+
 ## Which one fits you?
 
 1. **Raccoons, foxes or coyotes nearby?** Choose a fixed coop with a covered run.

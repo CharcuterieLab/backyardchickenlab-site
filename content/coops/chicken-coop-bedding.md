@@ -48,7 +48,7 @@ Start at 3 to 4 inches. Less than that gets wet through quickly.
 
 The deep litter figures are Minnesota's. It says composting begins at 12 to 15 inches, and regular stirring prevents a crust. Ohio State University Extension warns that deep bedding can raise humidity, so check it daily. It needs a raised sill to hold it in, [good ventilation](/coops/coop-ventilation/) and a full clean-out in spring.
 
-If this is your first flock, start with regular changes.
+If this is your first flock, start with regular changes and put them on your [chicken care schedule](/start/chicken-care-schedule/).
 
 ## When to change it
 

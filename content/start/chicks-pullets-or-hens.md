@@ -22,7 +22,7 @@ All three get you to the same place: a laying flock. What changes is how much yo
 | Needs a brooder | Yes, 6 to 8 weeks | No, once fully feathered | No |
 | Wait for eggs | About 18 to 22 weeks | 18 to 22 weeks minus their age | May already be laying |
 
-The price, work and risk rankings are NC State Extension's. The timing comes from University of Arizona Extension.
+The price, work and risk rankings are NC State Extension's. The timing comes from University of Arizona Extension. Our [chick calendar](/start/when-to-get-chicks/) shows what that means month by month.
 
 ## Choose chicks if
 

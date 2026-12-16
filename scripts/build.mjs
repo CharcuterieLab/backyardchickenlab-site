@@ -173,6 +173,40 @@ function findImage(base) {
   }
   return '';
 }
+// Read width/height from the file header (WebP, PNG, JPEG) so pages reserve space and don't jump while loading.
+const dimCache = new Map();
+function imgSize(src) {
+  if (dimCache.has(src)) return dimCache.get(src);
+  let d = null;
+  try {
+    const b = fs.readFileSync(path.join(ROOT, 'public', src));
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const c = b.toString('ascii', 12, 16);
+      if (c === 'VP8 ') d = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      else if (c === 'VP8L') { const n = b.readUInt32LE(21); d = [(n & 0x3fff) + 1, ((n >> 14) & 0x3fff) + 1]; }
+      else if (c === 'VP8X') d = [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+    } else if (b.readUInt32BE(0) === 0x89504e47) d = [b.readUInt32BE(16), b.readUInt32BE(20)];
+    else if (b[0] === 0xff && b[1] === 0xd8) {
+      for (let i = 2; i < b.length - 9;) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { d = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; break; }
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+  } catch { d = null; }
+  dimCache.set(src, d);
+  return d;
+}
+// Netlify Image CDN resizes on the fly, so cards get small files without keeping extra copies in the repo.
+// `npm run serve` answers these URLs with the original file.
+const cdn = (src, w) => `/.netlify/images?url=${encodeURIComponent(src)}&amp;w=${w}`;
+const CARD_SIZES = '(max-width: 640px) 100vw, 400px';
+function img(src, { alt = '', sizes = '100vw', widths = [480, 800, 1200], eager = false, cls = '' } = {}) {
+  const d = imgSize(src);
+  const srcset = d ? [...widths.filter((w) => w < d[0]).map((w) => `${cdn(src, w)} ${w}w`), `${src} ${d[0]}w`].join(', ') : '';
+  return `<img${cls ? ` class="${cls}"` : ''} src="${src}"${srcset ? ` srcset="${srcset}" sizes="${sizes}"` : ''} alt="${esc(alt)}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+}
 
 // ---------- load content ----------
 const pages = [];
@@ -207,7 +241,8 @@ const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter
 const LOGO = `<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#8F2D26"/><path d="M7 16 17 8l10 8M9.500 15v11h15V15" stroke="#F2B33D" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="17" cy="20.500" rx="3" ry="3.800" fill="#FCF9F5"/></svg>`;
 
 function layout({ title, description, url, body, schema = [], current = '', ogType = 'website', image = '', noindex = false }) {
-  const fullTitle = url === '/' ? title : `${title} | ${site.name}`;
+  const branded = `${title} | ${site.name}`;
+  const fullTitle = url === '/' || branded.length > 60 || title.includes(site.name) ? title : branded;
   const nav = navHubs.map((h) => `<a href="/${h.slug}/"${current === h.slug ? ' aria-current="page"' : ''}>${esc(h.nav)}</a>`).join('');
   const ld = schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
   return `<!doctype html>
@@ -287,7 +322,7 @@ function newsletterBox(compact = false) {
 }
 
 const pageTitle = (p) => p.fm.h1 || p.fm.title;
-const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : ''}<strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
+const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}">${p.image ? img(p.image, { sizes: CARD_SIZES, widths: [400, 800] }) : ''}<strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
 
 // ---------- article ----------
 function renderArticle(p) {
@@ -319,7 +354,7 @@ function renderArticle(p) {
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
-  ${p.image ? `<figure class="hero-img"><img src="${p.image}" alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
+  ${p.image ? `<figure class="hero-img">${img(p.image, { alt: fm.imageAlt || 'Illustration: ' + pageTitle(p), sizes: '(max-width: 900px) 100vw, 860px', eager: true })}<figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
 </div>
 <div class="wrap article-grid">
@@ -351,7 +386,7 @@ function renderHub(hub) {
   ${crumbHtml(items)}
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
-  ${hubImg ? `<figure class="hub-img"><img src="${hubImg}" alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
+  ${hubImg ? `<figure class="hub-img">${img(hubImg, { alt: hub.imageAlt || 'Illustration: ' + hub.name, sizes: '(max-width: 1000px) 100vw, 960px', eager: true })}</figure>` : ''}
   ${hp.length ? `<div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
     ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}
@@ -398,7 +433,7 @@ function renderHome() {
 <section class="wrap section">
   <h2 class="section-title">Start with your question</h2>
   <div class="hub-grid">
-    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? `<img src="${findImage(`hubs/${h.slug}`)}" alt="" loading="lazy">` : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
+    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? img(findImage(`hubs/${h.slug}`), { sizes: CARD_SIZES, widths: [400, 800] }) : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
   </div>
 </section>
 ${featured.length ? `<section class="wrap section"><h2 class="section-title">Most useful right now</h2><div class="cards cards-3">${featured.map(card).join('')}</div></section>` : ''}
@@ -418,7 +453,7 @@ ${featured.length ? `<section class="wrap section"><h2 class="section-title">Mos
 </section>
 ${latest.length ? `<section class="wrap section"><h2 class="section-title">Newest guides</h2><div class="cards cards-3">${latest.map(card).join('')}</div></section>` : ''}
 <div class="wrap">${newsletterBox()}</div>`;
-  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body: homeImg ? body.replace('<div class="hero-panel">', `<div class="hero-panel has-img"><img class="panel-img" src="${homeImg}" alt="Illustration: a small backyard flock outside a wooden coop">`) : body, schema, image: homeImg });
+  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body: homeImg ? body.replace('<div class="hero-panel">', `<div class="hero-panel has-img">${img(homeImg, { cls: 'panel-img', alt: 'Illustration: a small backyard flock outside a wooden coop', sizes: '(max-width: 900px) 100vw, 520px', widths: [520, 800], eager: true })}`) : body, schema, image: homeImg });
 }
 
 function renderStatic(s) {
@@ -467,5 +502,17 @@ const urls = ['/', ...builtHubs.filter(hasArticles).map((h) => `/${h.slug}/`), .
 const lastmod = (u) => byUrl.get(u)?.fm.updated || BUILD_DATE;
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${abs(u)}</loc><lastmod>${lastmod(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+
+// llms.txt (llmstxt.org): a plain map of the site for AI assistants and answer engines.
+const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, '').replace(/\s+/g, ' ').trim();
+const llms = [`# ${site.name}`, '', `> ${site.description}`, '',
+  `Guides are written by ${site.author} from university extension, government and veterinary sources, which are listed at the end of each guide. Product picks are research-based, not hands-on tests.`, ''];
+for (const h of builtHubs.filter(hasArticles)) {
+  llms.push(`## ${h.name}`, '', `- [${h.h1}](${abs(`/${h.slug}/`)}): ${plain(h.intro)}`);
+  for (const p of pages.filter((q) => q.hub === h)) llms.push(`- [${pageTitle(p)}](${abs(p.url)}): ${plain(p.fm.answer || p.fm.description)}`);
+  llms.push('');
+}
+llms.push('## About', '', ...statics.map((s) => `- [${s.fm.h1 || s.fm.title}](${abs(s.url)}): ${plain(s.fm.description)}`), '');
+fs.writeFileSync(path.join(DIST, 'llms.txt'), llms.join('\n'));
 
 console.log(`Built ${1 + builtHubs.length + pages.length + statics.length} pages: ${pages.length} articles, ${builtHubs.length} hubs, ${statics.length} static pages + home.`);

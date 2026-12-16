@@ -29,7 +29,9 @@ becomes the page FAQ and its FAQPage schema automatically.
 - State chicken laws: put them in `content/start/` with `folder: chicken-laws` so they build at `/chicken-laws/<state>/`.
 - Product picks: `::pick name=...; badge=...; asin=TBD; for=...`. Tools: `::embed <name>` pulls in `src/embeds/<name>.html`.
 - Static pages (about, disclosure, privacy, newsletter, how we choose) are in `content/pages/`.
-- Images: save to `public/images/<hub>/<slug>.webp` and the page uses it automatically. Hub banners: `public/images/hubs/<hub>.webp`; homepage: `public/images/home/hero.webp`. Alt text comes from `imageAlt:`.
+- Images: save to `public/images/<hub>/<slug>.webp` and the page uses it automatically. Hub banners: `public/images/hubs/<hub>.webp`; homepage: `public/images/home/hero.webp`. Alt text comes from `imageAlt:`. Width and height are read from the file, and cards and heroes get smaller copies through Netlify Image CDN (`/.netlify/images`), so upload one full-size image and nothing else.
+- `llms.txt` (a site map for AI assistants) is generated on every build from hub intros and each guide's `answer`.
+- Titles get " | Backyard Chicken Lab" only when that still fits in 60 characters.
 - Site settings are in `src/data/site.json`, including `amazonTag` and the beehiiv `newsletterFormAction`.
 
 ## Check before publishing

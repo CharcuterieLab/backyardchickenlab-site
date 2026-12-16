@@ -52,11 +52,20 @@ for (const f of files) {
   if (!title) errors.push(`${url}: no <title>`);
   else if (titles.has(title)) errors.push(`${url}: duplicate title with ${titles.get(title)}`);
   else titles.set(title, url);
+  if (title && title.replace(/&amp;/g, '&').length > 65) warnings.push(`${url}: title is ${title.length} characters (Google shows about 60)`);
   const desc = html.match(/<meta name="description" content="([^"]*)">/)?.[1] || '';
   if (!desc) errors.push(`${url}: no meta description`);
   else if (desc.length > 165) warnings.push(`${url}: description is ${desc.length} characters (aim for 120-160)`);
   for (const m of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     if (!exists(m[1])) errors.push(`${url}: broken internal link ${m[1]}`);
+  }
+  for (const m of html.matchAll(/\/\.netlify\/images\?url=([^&"]+)/g)) {
+    const src = decodeURIComponent(m[1]);
+    if (!exists(src)) errors.push(`${url}: resized image points to missing ${src}`);
+  }
+  for (const m of html.matchAll(/<img [^>]*>/g)) {
+    if (/class="statcounter"/.test(m[0])) continue;
+    if (!/ width="\d+"/.test(m[0])) warnings.push(`${url}: image without width/height ${m[0].match(/src="([^"]+)"/)?.[1] || ''}`);
   }
   const waiting = (html.match(/data-asin-missing="1"/g) || []).length;
   if (waiting) { picksWaiting += waiting; pagesWaiting.add(url); }
@@ -73,6 +82,7 @@ for (const f of files) {
   }
 }
 
+if (!fs.existsSync(path.join(DIST, 'llms.txt'))) errors.push('llms.txt missing');
 console.log(`Checked ${files.length} pages.`);
 if (picksWaiting) {
   const msg = `${picksWaiting} product pick(s) on ${pagesWaiting.size} page(s) need an Amazon ID (ASIN); their buttons stay hidden until then.`;

@@ -10,7 +10,7 @@ facts: 6-hen coop=4 x 6 ft | Floor height=At least 1 ft | Openings=1/4 to 1/2 in
 related: /coops/chicken-coop-size/, /coops/where-to-put-a-chicken-coop/, /coops/coop-ventilation/, /coops/types-of-chicken-coops/
 sources: Oregon State Extension: Backyard Chicken Coop Design|https://extension.oregonstate.edu/catalog/pub/ec-1644-backyard-chicken-coop-design; Penn State Extension: Small Scale Poultry Housing|https://extension.psu.edu/small-scale-poultry-housing; Penn State Extension: Enclosing the Backyard Flock|https://extension.psu.edu/enclosing-the-backyard-flock; Extension Foundation: Housing Design|https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/housing-design-for-small-and-backyard-poultry-flocks/; NC State Extension: Keeping Garden Chickens|https://content.ces.ncsu.edu/keeping-garden-chickens-in-north-carolina; University of Maryland Extension: Coop Construction|https://extension.umd.edu/resource/coop-construction-general-requirements; Utah State Extension: Rodents and Backyard Chickens|https://extension.usu.edu/news_sections/agriculture_and_natural_resources/rodent-chicken
 ---
-This is a planning guide, not a full set of blueprints. It gives you the sizes and features to aim for, so you can judge a plan or design your own.
+This is a planning guide, not a full set of blueprints. It gives you the sizes and features to aim for, so you can judge a plan or design your own. Not sure which style to build? Compare the [main types of chicken coops](/coops/types-of-chicken-coops/) first.
 
 ## Decide the size first
 

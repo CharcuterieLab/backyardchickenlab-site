@@ -8,6 +8,8 @@ const DIST = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'd
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.xml': 'application/xml', '.txt': 'text/plain', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 
 http.createServer((req, res) => {
+  // Netlify Image CDN URLs: serve the original file locally.
+  if (req.url.startsWith('/.netlify/images')) req.url = new URL(req.url, 'http://x').searchParams.get('url') || '/';
   let p = decodeURIComponent(req.url.split('?')[0]);
   let file = path.join(DIST, p);
   if (!file.startsWith(DIST)) { res.writeHead(403); return res.end(); }
