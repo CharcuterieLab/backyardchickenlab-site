@@ -156,8 +156,8 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
 .hero-img figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .hub-img { margin: 22px 0 0; max-width: 960px; }
 .hub-img img { aspect-ratio: 21 / 9; }
-.card img, .hub-card img { width: calc(100% + 40px); margin: -20px -20px 8px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px 16px 0 0; }
-.panel-img { width: calc(100% + 56px); margin: -28px -28px 18px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px 20px 0 0; display: block; }
+.card img, .hub-card img { width: calc(100% + 40px); max-width: none; margin: -20px -20px 8px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px 16px 0 0; }
+.panel-img { width: calc(100% + 56px); max-width: none; margin: -28px -28px 18px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px 20px 0 0; display: block; }
 
 /* Best Picks: product cards and disclosure */
 .disclosure { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; max-width: 860px; }
