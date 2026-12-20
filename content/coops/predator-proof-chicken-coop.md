@@ -4,6 +4,7 @@ h1: "How to predator-proof a coop and run"
 card: "Predator-proof a coop and run"
 description: "How to predator-proof a chicken coop: the right mesh, how deep to bury it, roofs, doors and nightly habits, with a table of which predator does what."
 cluster: predator-proofing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Lock the flock in a solid coop every night, cover openings with 1/4 to 1/2 inch hardware cloth, roof the run, and stop diggers with mesh buried 12 inches deep or an apron laid 12 inches outward. Chicken wire won't stop most predators."
 facts: Mesh=1/4 to 1/2 in. hardware cloth | Bury=12 in. deep | Or apron=12 in. outward | Every night=Doors closed and locked

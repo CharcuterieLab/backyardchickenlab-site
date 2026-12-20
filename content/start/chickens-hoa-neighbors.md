@@ -4,6 +4,7 @@ h1: "HOAs, neighbors and noise"
 card: "HOAs, neighbors and noise"
 description: "Can an HOA ban chickens, and how do you keep neighbors happy? What HOA rules usually cover, how loud hens are, and how to prevent complaints."
 cluster: local-rules
+published: 2026-12-15
 updated: 2026-12-15
 answer: "An HOA can be stricter than your city, and a city permit may not override it, so read your covenants first. To keep neighbors happy, skip the rooster, keep the coop clean and dry, set it well back from their homes and talk to them before the birds arrive."
 facts: HOA and city=Both must allow hens | Hen squawk=About 63 dBA at 2 ft | Biggest objection=Crowing | Odor fix=Clean, dry bedding

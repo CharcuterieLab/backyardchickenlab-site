@@ -4,6 +4,7 @@ h1: "How to get a coop ready for winter"
 card: "Get a coop ready for winter"
 description: "Winterize a chicken coop: block drafts, keep vents open, deepen bedding, stop water freezing, and decide if you need heat. With a fall checklist."
 cluster: care
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Block drafts at bird level, keep high vents open, add 4 to 6 inches of dry bedding, and make sure water can't freeze. Dry adult hens in a sheltered coop often need no heater. If you use one, choose a guarded radiant heater over an improvised heat lamp."
 facts: Bedding=4 to 6 in. | Vents=High ones stay open | Feed=Up to 25% more | Biggest risks=Damp and fire

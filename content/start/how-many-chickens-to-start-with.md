@@ -4,6 +4,7 @@ h1: "How many chickens to start with"
 card: "How many chickens to start with"
 description: "Start with at least three hens, or six for a family of four. See how many eggs, how much space and how much feed each flock size needs."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Start with at least three hens, because chickens are flock animals. Six is a good number for a family of four if your rules and yard allow it. University of Arizona Extension suggests three hens for every two people."
 facts: Absolute minimum=3 hens | Family of four=6 hens | Rule of thumb=3 hens per 2 people | Common city limit=5 or 6 birds

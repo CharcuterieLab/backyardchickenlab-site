@@ -4,6 +4,7 @@ h1: "How to check if you can keep chickens where you live"
 card: "Can I keep chickens where I live?"
 description: "How to find out if backyard chickens are allowed at your address: zoning, permits, setbacks and HOA rules, with real examples from four cities."
 cluster: local-rules
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Look up your address in your city or county zoning code, then check your HOA or deed restrictions, because both have to allow chickens. Ask the zoning office to confirm in writing before you buy birds. Many cities allow a few hens, ban roosters and set a minimum distance for the coop."
 facts: Check first=City or county zoning | Then check=HOA and deed rules | Typical city limit=5 or 6 birds | Roosters=Often banned

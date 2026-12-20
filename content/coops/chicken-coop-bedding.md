@@ -4,6 +4,7 @@ h1: "Best bedding types for the coop floor"
 card: "Best coop bedding"
 description: "Pine shavings are the best all-round coop bedding. Compare straw, sand, rice hulls and paper, plus how deep to lay it and when to change it."
 cluster: care
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Pine shavings are the best all-round choice for a coop floor. The Extension Foundation names softwood shavings as the best litter in general, with pine preferred. Lay them 3 to 4 inches deep, stir often, and replace them when damp or smelly."
 facts: Best overall=Pine shavings | Depth=3 to 4 in. | Stir=Often, daily if you can | Replace=About every 6 weeks, or when wet

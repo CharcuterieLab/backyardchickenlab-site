@@ -4,6 +4,7 @@ h1: "Chicks, pullets or grown hens?"
 card: "Chicks, pullets or grown hens?"
 description: "Chicks are cheapest, pullets are easiest and hens lay soonest. Compare cost, work, risk and time to first egg before you buy your first chickens."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Pullets, which are young hens, are the easiest start for most beginners because they skip the brooder. Day-old chicks cost the least but need 6 to 8 weeks of brooding and about 18 to 22 weeks to lay. Buy grown hens only if you trust the seller about their age."
 facts: Cheapest=Day-old chicks | Easiest=Started pullets | Chick brooding=6 to 8 weeks | First eggs from chicks=18 to 22 weeks

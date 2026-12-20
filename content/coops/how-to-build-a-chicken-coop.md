@@ -4,6 +4,7 @@ h1: "How to build a chicken coop"
 card: "How to build a chicken coop"
 description: "Plan and build a backyard chicken coop: sizes by flock, a sheet-material estimate, nine building steps, and the features extension guides call for."
 cluster: building
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Build a raised, dry, draft-free box with at least 3 to 4 square feet of floor per hen, vents near the roof, a roost, nest boxes and a run covered in hardware cloth. A 4 by 6 foot coop suits six hens. Check permits and setbacks before you buy lumber."
 facts: 6-hen coop=4 x 6 ft | Floor height=At least 1 ft | Openings=1/4 to 1/2 in. hardware cloth | Check first=Permits and setbacks

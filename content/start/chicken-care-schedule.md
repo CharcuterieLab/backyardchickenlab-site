@@ -4,6 +4,7 @@ h1: "Daily, weekly and monthly chicken care"
 card: "Chicken care schedule"
 description: "A simple chicken care schedule: what to do every day, week, month and season, how long it takes, and what to arrange when you go on vacation."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Every day, give fresh water and feed, collect eggs, look over each bird and lock the coop at dusk. Clean the coop weekly, inspect wire and latches monthly, and do one deep clean a year. University of Maryland Extension budgets about 20 minutes a day for 10 hens."
 facts: Daily time=About 20 minutes | Egg collection=Twice a day | Coop cleaning=Weekly | Deep clean=At least yearly

@@ -260,6 +260,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 <meta property="og:site_name" content="${esc(site.name)}">
 ${image ? `<meta property="og:image" content="${abs(image)}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -304,6 +305,20 @@ var sc_security="90dae689";
 </html>`;
 }
 
+// Who is behind the site: one Organization and one Person, referenced by @id from every page.
+const ORG_ID = `${site.url}/#organization`;
+const AUTHOR_ID = `${site.url}/about/#author`;
+const orgSchema = () => ({
+  '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: site.name, url: site.url, description: site.description,
+  ...(site.logo ? { logo: { '@type': 'ImageObject', url: abs(site.logo), width: 512, height: 512 } } : {}),
+  founder: { '@id': AUTHOR_ID },
+});
+const personSchema = () => ({
+  '@type': 'Person', '@id': AUTHOR_ID, name: site.author, url: abs('/about/'), description: site.authorBio,
+  worksFor: { '@id': ORG_ID }, knowsAbout: ['Backyard chickens', 'Chicken coops', 'Poultry care', 'Egg production'],
+});
+const publisherRef = { '@type': 'Organization', '@id': ORG_ID, name: site.name, url: site.url, ...(site.logo ? { logo: abs(site.logo) } : {}) };
+
 const crumbs = (items) => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: abs(it.url) })),
@@ -342,8 +357,8 @@ function renderArticle(p) {
     {
       '@context': 'https://schema.org', '@type': 'Article', headline: pageTitle(p), description: fm.description,
       datePublished: fm.published || fm.updated, dateModified: fm.updated, mainEntityOfPage: abs(p.url),
-      author: { '@type': 'Person', name: site.author, url: abs('/about/') },
-      publisher: { '@type': 'Organization', name: site.name, url: site.url },
+      author: personSchema(),
+      publisher: publisherRef,
     },
   ];
   if (p.faqs.length) schema.push(faqSchema(p.faqs));
@@ -351,7 +366,7 @@ function renderArticle(p) {
 <div class="wrap article-head">
   ${crumbHtml(items)}
   <h1>${esc(pageTitle(p))}</h1>
-  <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
+  <p class="byline">By <a href="/about/">${esc(site.author)}</a> · ${fm.published && fm.published !== fm.updated ? `Published ${fmtDate(fm.published)} · ` : ''}Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
   ${p.image ? `<figure class="hero-img">${img(p.image, { alt: fm.imageAlt || 'Illustration: ' + pageTitle(p), sizes: '(max-width: 900px) 100vw, 860px', eager: true })}<figcaption>Illustration</figcaption></figure>` : ''}
@@ -408,7 +423,7 @@ function renderHome() {
   const latest = [...pages].sort((a, b) => (b.fm.updated || '').localeCompare(a.fm.updated || '')).slice(0, 6);
   const featured = ['/start/how-to-start-a-backyard-flock/', '/coops/chicken-coop-size/', '/feeding/what-to-feed-chickens/'].map((u) => byUrl.get(u)).filter(Boolean);
   const homeImg = findImage('home/hero');
-  const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, description: site.description }];
+  const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.url}/#website`, name: site.name, url: site.url, description: site.description, publisher: { '@id': ORG_ID } }, orgSchema()];
   const body = `
 <section class="hero">
   <div class="wrap hero-inner">
@@ -461,13 +476,14 @@ function renderStatic(s) {
   const items = [{ name: 'Home', url: '/' }, { name: s.fm.h1 || s.fm.title, url: s.url }];
   if (s.fm.layout === 'tool') {
     const faqs = extractFaqs(s.body);
-    const schema = [crumbs(items), { '@context': 'https://schema.org', '@type': 'WebApplication', name: s.fm.h1 || s.fm.title, url: abs(s.url), description: s.fm.description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: { '@type': 'Organization', name: site.name, url: site.url } }];
+    const schema = [crumbs(items), { '@context': 'https://schema.org', '@type': 'WebApplication', name: s.fm.h1 || s.fm.title, url: abs(s.url), description: s.fm.description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: publisherRef }];
     if (faqs.length) schema.push(faqSchema(faqs));
     const tbody = `<div class="wrap article-head tool-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1>${s.fm.lead ? `<p class="lead">${inline(s.fm.lead)}</p>` : ''}</div><div class="wrap tool-page">${html}</div><div class="wrap">${newsletterBox()}</div>`;
     return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body: tbody, schema, image: s.fm.image || '' });
   }
   const body = `<div class="wrap article-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1></div><div class="wrap narrow"><article class="prose">${html}${s.slug === 'newsletter' ? (site.newsletterFormAction ? newsletterBox() : '<p><strong>Sign-ups open soon.</strong> The form will appear here when the first issue is ready.</p>') : ''}</article></div>`;
-  return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body, schema: [crumbs(items)] });
+  const extra = s.slug === 'about' ? [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url: abs(s.url), mainEntity: personSchema() }, orgSchema()] : [];
+  return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body, schema: [crumbs(items), ...extra] });
 }
 
 // ---------- write ----------

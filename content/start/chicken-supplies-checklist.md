@@ -4,6 +4,7 @@ h1: "Beginner chicken supplies checklist"
 card: "Beginner supplies checklist"
 description: "A backyard chicken supplies checklist: what you need for chicks, what you need for laying hens, the right sizes, and what you can skip."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Grown hens need a secure coop and run, a feeder, a waterer, layer feed, oyster shell, grit, bedding and a metal feed can. Chicks also need a brooder, a safe heat source, starter feed and a chick waterer. Buy for the stage your birds are at."
 facts: Feeder space=3 to 4 in. per hen | Nest boxes=1 per 4 hens | Roost=Up to 10 in. per hen | Feed storage=Metal can, tight lid

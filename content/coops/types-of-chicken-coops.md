@@ -4,6 +4,7 @@ h1: "Types of chicken coops compared"
 card: "Types of chicken coops"
 description: "Compare fixed coops with runs, walk-in coops, chicken tractors, converted sheds and small prefab coops by space, security, cleaning and flock size."
 cluster: building
+published: 2026-12-15
 updated: 2026-12-15
 answer: "A raised or walk-in coop with a fixed, covered run suits most backyards because it can be fully predator-proofed. A movable coop, or chicken tractor, gives hens fresh grass but is harder to secure. A converted shed is often the best value if you already own one."
 facts: Best for most yards=Fixed coop and covered run | Best for fresh grass=Chicken tractor | Easiest to clean=Walk-in coop | Best reuse=Converted shed

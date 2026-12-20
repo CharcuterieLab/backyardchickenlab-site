@@ -4,6 +4,7 @@ h1: "Do you need a rooster?"
 card: "Do you need a rooster?"
 description: "Hens lay eggs without a rooster. You only need one to hatch chicks. See the pros, cons, noise rules and how many hens one rooster needs."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "No. Hens lay eggs without a rooster, and you only need one if you want fertile eggs to hatch. For most backyards a hens-only flock is the better choice: it's quieter, and many cities ban roosters."
 facts: Needed for eggs=No | Needed for chicks=Yes | Minimum hens per rooster=10 | City rules=Often banned

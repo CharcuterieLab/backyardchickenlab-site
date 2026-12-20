@@ -4,6 +4,7 @@ h1: "What to feed chickens"
 card: "What to feed chickens"
 description: "Feed chickens a complete feed for their age: starter, grower, then layer. See protein, amounts, treats, foods to avoid and how to store feed."
 cluster: feed-types
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Feed a complete commercial feed made for the birds' age: starter until about 6 weeks, grower until laying, then layer feed at 18 to 20 weeks or the first egg. Keep fresh water available all the time and treats small. A laying hen eats about a quarter pound a day."
 facts: Chicks=Starter, 18 to 20% protein | Growing birds=Grower, 15 to 16% protein | Laying hens=Layer, about 16% protein | Amount=About 1/4 lb per hen per day

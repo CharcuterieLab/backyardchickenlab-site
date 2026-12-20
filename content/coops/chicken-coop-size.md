@@ -4,6 +4,7 @@ h1: "How big should a chicken coop be?"
 card: "How big should a chicken coop be?"
 description: "Plan 3 to 4 square feet of coop per hen with a run, or 8 to 10 without. See coop sizes for 3 to 12 chickens and why extension sources differ."
 cluster: sizing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Plan on 3 to 4 square feet of coop floor per standard hen if the birds have an outdoor run, so about 16 square feet for four hens. Without outdoor access, Oregon State Extension says 8 to 10 square feet per bird."
 facts: With a run=3 to 4 sq ft per hen | Without a run=8 to 10 sq ft per hen | 4 hens=12 to 16 sq ft | 6 hens=18 to 24 sq ft

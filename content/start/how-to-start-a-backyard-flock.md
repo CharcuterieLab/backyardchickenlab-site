@@ -4,6 +4,7 @@ h1: "How to start a backyard flock"
 card: "How to start a backyard flock"
 description: "How to start a backyard chicken flock in 7 steps: check local rules, choose a flock size, plan the coop, pick birds and set up daily care."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Check your city, county and HOA rules first, then plan a coop for at least three hens, and only then order birds. Day-old chicks cost the least but need about 6 to 8 weeks in a heated brooder. Most start laying at 18 to 22 weeks."
 facts: Minimum flock=3 hens | Coop space=3 to 4 sq ft per hen | Brooder time=6 to 8 weeks | First eggs=Usually 18 to 22 weeks

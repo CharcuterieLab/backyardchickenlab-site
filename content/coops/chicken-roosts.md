@@ -4,6 +4,7 @@ h1: "Roost height, width and spacing"
 card: "Roost height, width and spacing"
 description: "Set chicken roosts about 2 feet high with 8 to 10 inches per bird and 12 inches between bars. See roost lengths by flock size and the best wood."
 cluster: sizing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Set the roost about 2 feet off the floor and allow 8 to 10 inches of bar per hen. Use wood about 2 inches wide with rounded top edges, and leave about 12 inches between bars. Never put a roost higher than 4 feet."
 facts: Height=About 2 ft | Per hen=8 to 10 in. | Between bars=About 12 in. | Maximum height=4 ft

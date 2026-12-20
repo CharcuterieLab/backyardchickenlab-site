@@ -4,6 +4,7 @@ h1: "Chickens and kids: staying safe from Salmonella"
 card: "Chickens and kids"
 description: "Children under 5 shouldn't handle chickens. See CDC's rules for kids and backyard flocks, safe jobs for older children, and when to call a doctor."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "CDC says children under 5 shouldn't handle chicks or other poultry, or spend time where the birds live. Older children can help if an adult supervises and everyone washes their hands with soap and running water right afterward. Healthy-looking birds can still spread Salmonella."
 facts: Under 5=No handling | Older kids=Supervised | After every visit=Soap and running water | Indoors=No live poultry

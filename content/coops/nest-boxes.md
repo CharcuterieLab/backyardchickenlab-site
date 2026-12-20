@@ -4,6 +4,7 @@ h1: "How many nest boxes you need, and what size"
 card: "Nest boxes: how many and what size"
 description: "Plan one 12 x 12 inch nest box for every four hens. See how many you need by flock size, how high to mount them, and how to stop floor eggs."
 cluster: sizing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Plan one nest box for every four hens, about 12 inches deep, wide and tall. Four hens can manage with one, though Penn State Extension advises two. Mount boxes about 2 feet off the floor in the darkest, quietest part of the coop."
 facts: How many=1 per 4 hens | Size=12 x 12 x 12 in. | Height=About 2 ft | Bedding=2 in. or more

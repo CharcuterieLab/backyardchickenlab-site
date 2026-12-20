@@ -4,6 +4,7 @@ h1: "Where to put a chicken coop"
 card: "Where to put a chicken coop"
 description: "Put a chicken coop on high, well-drained ground, facing south or east, with legal setbacks. Use this scorecard to compare spots in your yard."
 cluster: building
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Put the coop on the highest, best-drained spot that meets your setback rules, with the run and windows facing south or east and the back toward the prevailing wind. Keep it close enough to your house that you'll visit several times a day."
 facts: Ground=High and well drained | Windows and run=South or east | Wind=Openings on the sheltered side | Rules first=Setbacks

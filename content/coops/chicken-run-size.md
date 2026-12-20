@@ -4,6 +4,7 @@ h1: "How much run space chickens need"
 card: "How much run space chickens need"
 description: "Aim for 8 to 10 square feet of run per hen. See run sizes for 3 to 12 chickens, the smaller minimum some sources give, and how to handle mud."
 cluster: sizing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Aim for 8 to 10 square feet of outdoor run per hen, so about 40 square feet for four. NC State Extension gives a lower minimum of 4 to 5 square feet, which can work in a small yard if you manage the ground carefully."
 facts: Target=8 to 10 sq ft per hen | Lowest extension minimum=4 to 5 sq ft | 4 hens=32 to 40 sq ft | Bantams=4 sq ft each

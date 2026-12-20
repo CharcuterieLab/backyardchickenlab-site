@@ -4,6 +4,7 @@ h1: "Hardware cloth vs. chicken wire"
 card: "Hardware cloth vs. chicken wire"
 description: "Use hardware cloth to keep predators out and chicken wire only to keep chickens in. Compare mesh sizes and see how much you need for your run."
 cluster: predator-proofing
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Use hardware cloth anywhere a predator could reach your birds. Utah State Extension recommends a mesh of 1/4 to 1/2 inch and says chicken wire only keeps chickens in, because most predators can tear through it."
 facts: For predators=Hardware cloth | Mesh size=1/4 to 1/2 in. | Chicken wire=Keeps chickens in only | 6-hen run=About 290 sq ft of mesh

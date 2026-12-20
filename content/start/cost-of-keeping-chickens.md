@@ -4,6 +4,7 @@ h1: "What backyard chickens cost"
 card: "What backyard chickens cost"
 description: "What backyard chickens cost to set up and feed, with a worked budget for 4, 6 and 10 hens based on University of Maryland Extension figures."
 cluster: costs
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Expect several hundred to over a thousand dollars up front, mostly for housing, then about $110 a year in feed for four hens. In a 2026 University of Maryland Extension budget, 10 hens cost $1,759 over three years, or $3.37 per dozen eggs before labor."
 facts: Up-front cost=Several hundred to $1,000+ | Biggest startup cost=Coop and run | Feed for 4 hens=About $110 a year | Feed per dozen eggs=4.5 to 5 lb

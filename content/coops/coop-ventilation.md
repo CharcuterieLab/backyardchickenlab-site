@@ -4,6 +4,7 @@ h1: "Coop ventilation without drafts"
 card: "Coop ventilation without drafts"
 description: "Put vents near the roof, above the birds' heads, and keep them open all winter. How to tell if a coop is too damp, and how to fix drafts."
 cluster: building
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Put vents high in the walls or at the roofline, above the birds' heads, and keep some open all year, including winter. Block gaps at roost level. If you smell ammonia or see condensation, the coop needs more airflow and drier bedding."
 facts: Vents=High, near the roof | Drafts=Block at roost level | In winter=Keep some vents open | Warning signs=Ammonia or condensation

@@ -13,6 +13,7 @@ h1: "On-page heading"
 card: "Short name for cards and breadcrumbs"
 description: "Meta description, 120-160 characters."
 cluster: sizing
+published: 2026-12-14
 updated: 2026-12-14
 answer: "2-3 sentence short answer shown at the top."
 facts: Label=Value | Label=Value
@@ -32,6 +33,8 @@ becomes the page FAQ and its FAQPage schema automatically.
 - Images: save to `public/images/<hub>/<slug>.webp` and the page uses it automatically. Hub banners: `public/images/hubs/<hub>.webp`; homepage: `public/images/home/hero.webp`. Alt text comes from `imageAlt:`. Width and height are read from the file, and cards and heroes get smaller copies through Netlify Image CDN (`/.netlify/images`), so upload one full-size image and nothing else.
 - `llms.txt` (a site map for AI assistants) is generated on every build from hub intros and each guide's `answer`.
 - Titles get " | Backyard Chicken Lab" only when that still fits in 60 characters.
+- `published:` is the date a guide first went live; never change it. Bump `updated:` when you revise a guide. The byline shows both once they differ.
+- Logo: `public/images/logo.png` (square PNG, 512×512) is the logo Google and AI search see in the Organization schema; `public/apple-touch-icon.png` is the phone home-screen icon. The header logo and favicon stay SVG.
 - Site settings are in `src/data/site.json`, including `amazonTag` and the beehiiv `newsletterFormAction`.
 
 ## Check before publishing

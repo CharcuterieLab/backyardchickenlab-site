@@ -4,6 +4,7 @@ h1: "Are backyard eggs cheaper than store eggs?"
 card: "Are backyard eggs cheaper?"
 description: "Usually not. Compare the cost per dozen for 4, 6 and 10 hens with the November 2026 average store price of $2.30, with and without the coop."
 cluster: costs
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Usually not. Store eggs averaged $2.30 a dozen in November 2026, while we estimate $4.60 a dozen for six backyard hens over three years, including a $500 coop. Home eggs compare better with premium cartons, larger flocks and coops that are already paid for."
 facts: Store average=$2.30 a dozen (Nov 2026) | 4 hens=About $6.02 | 6 hens=About $4.60 | 10 hens=$3.37

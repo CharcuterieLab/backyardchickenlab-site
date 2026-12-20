@@ -83,6 +83,13 @@ for (const f of files) {
 }
 
 if (!fs.existsSync(path.join(DIST, 'llms.txt'))) errors.push('llms.txt missing');
+for (const f of fs.readdirSync(path.join(ROOT, 'content'), { withFileTypes: true })) {
+  if (!f.isDirectory() || f.name === 'pages') continue;
+  for (const md of fs.readdirSync(path.join(ROOT, 'content', f.name)).filter((x) => x.endsWith('.md'))) {
+    if (!/^published:/m.test(fs.readFileSync(path.join(ROOT, 'content', f.name, md), 'utf8'))) warnings.push(`content/${f.name}/${md}: no published: date (the Updated date is used instead)`);
+  }
+}
+if (site.logo && !fs.existsSync(path.join(DIST, site.logo))) errors.push(`logo ${site.logo} missing`);
 console.log(`Checked ${files.length} pages.`);
 if (picksWaiting) {
   const msg = `${picksWaiting} product pick(s) on ${pagesWaiting.size} page(s) need an Amazon ID (ASIN); their buttons stay hidden until then.`;

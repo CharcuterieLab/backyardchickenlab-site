@@ -4,6 +4,7 @@ h1: "When to get chicks"
 card: "When to get chicks"
 description: "Spring is the easiest time to get chicks in most places. See when chicks hatched each month can go outside and when they should start laying."
 cluster: first-flock
+published: 2026-12-15
 updated: 2026-12-15
 answer: "Spring is the easiest time for most beginners, because chicks leave the brooder just as the weather warms. Count back 6 to 8 weeks from when your area stays above 50°F. Chicks hatched on March 1 usually start laying in July or early August."
 facts: Easiest season=Spring | Brooder time=6 to 8 weeks | Outdoors=Above 50°F, fully feathered | First eggs=18 to 22 weeks
