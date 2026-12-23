@@ -68,7 +68,7 @@ Chickens can't be left with a full feeder for a week. Arrange for someone to vis
 
 - Refresh feed and water
 - Collect eggs, which make a good thank-you gift
-- Open and lock the coop, or check the automatic door if you have one
+- Open and lock the coop, or check the [automatic door](/best/automatic-chicken-coop-doors/) if you have one
 
 Leave written instructions, the vet's number and the normal bird count.
 

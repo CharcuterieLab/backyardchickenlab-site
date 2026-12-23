@@ -126,7 +126,7 @@ Mississippi State says a complete starter should be their only feed until 6 week
 
 ### Do chicks need light at night?
 
-They need light at first so they can find food and water. Colorado State suggests normal room lighting by day so chicks get used to day and night. A heat plate gives warmth without lighting the brooder.
+They need light at first so they can find food and water. Colorado State suggests normal room lighting by day so chicks get used to day and night. A [heat plate](/best/brooder-heat-plates/) gives warmth without lighting the brooder.
 
 ### How often should I clean the brooder?
 

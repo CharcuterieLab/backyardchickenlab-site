@@ -42,7 +42,7 @@ Heated founts, heated bases and heated dog bowls are the options University of M
 
 ## With power at the coop
 
-1. **Use the right heater.** Plastic founts need a waterer with a built-in heater. A heated base goes under a metal fount.
+1. **Use the right heater.** Plastic founts need a waterer with a built-in heater. A heated base goes under a metal fount. We compare five in [best heated chicken waterers](/best/heated-chicken-waterers/).
 2. **Raise it.** Minnesota suggests a stand, so hens don't kick bedding in and the heater sits away from the litter.
 3. **Cover part of a heated bowl** so birds can drink but can't step in.
 4. **Wire it safely.** Minnesota says extension cords are only for short-term use and not for running power to a coop. Use an electrician.

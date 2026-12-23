@@ -65,7 +65,7 @@ Penn State Extension is more generous with nests, advising two for the first fou
 3. Leave out nest boxes and any attached run.
 4. Divide by 4 for a comfortable number of standard hens, or by 3 for the upper limit.
 
-A coop with a 3 by 4 foot floor is 12 square feet. That suits three hens and stretches to four, whatever the box says.
+A coop with a 3 by 4 foot floor is 12 square feet. That suits three hens and stretches to four, whatever the box says. See [how many hens popular small coops really fit](/best/chicken-coops/).
 
 ## Predators come through small gaps
 

@@ -34,7 +34,7 @@ This is where the flock sleeps, and it matters most.
 1. **Cover windows and vents with hardware cloth.** Utah State recommends mesh between 1/4 and 1/2 inch.
 2. **Close the gaps.** Walk around it and look for holes at corners, eaves and door frames.
 3. **Raise it.** Oregon State Extension says at least 1 foot off the ground, with a solid wood or concrete floor, discourages rats, snakes, raccoons and skunks.
-4. **Close and lock every door at night.** An automatic door only helps if every bird is inside, so count them.
+4. **Close and lock every door at night.** An [automatic door](/best/automatic-chicken-coop-doors/) only helps if every bird is inside, so count them.
 
 ## Stop the diggers
 

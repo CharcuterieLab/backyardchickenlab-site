@@ -18,7 +18,7 @@ Newly hatched chicks can't control their own body temperature, UNH Extension say
 ## What you need
 
 - **A box or pen.** Arizona Extension says bird cages, dog crates and playpens all work. NC State says a brooder 2 by 3 feet and 18 inches deep holds 25 chicks to start.
-- **A heat source.** A brooder plate or heat panel. Arizona strongly discourages heat lamps and calls plates and panels much safer.
+- **A heat source.** A brooder plate or heat panel. Arizona strongly discourages heat lamps and calls plates and panels much safer. See the [best brooder heat plates](/best/brooder-heat-plates/).
 - **A thermometer.** Penn State suggests a high-low thermometer so you know the range when you're not watching.
 - **Bedding.** Wood shavings, the most common and effective choice according to UNH.
 - **A chick waterer.** Shallow enough that chicks can drink but not fall in.

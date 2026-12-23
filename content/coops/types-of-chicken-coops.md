@@ -55,7 +55,7 @@ Penn State says an existing shed or pole barn is another good option. You'll nee
 
 ## Small prefab coops
 
-Ready-made kits are quick, but don't rely on the advertised bird count. Measure the inside floor and divide by 3 to 4 square feet per hen. NC State Extension says tiny coops designed for two hens can be expensive, but may be right for some situations.
+Ready-made kits are quick, but don't rely on the advertised bird count. We checked six in our guide to the [best coops for small flocks](/best/chicken-coops/). Measure the inside floor and divide by 3 to 4 square feet per hen. NC State Extension says tiny coops designed for two hens can be expensive, but may be right for some situations.
 
 Before buying, check:
 

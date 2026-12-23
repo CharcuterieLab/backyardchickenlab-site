@@ -24,7 +24,7 @@ Work through this before your first hard freeze.
 | Check that high vents open and are meshed | Lets damp air and ammonia out |
 | Lay 4 to 6 inches of shavings or straw | Insulates the floor |
 | Check roosts: wood, with 9 inches or more per bird | Birds can fluff up and cover their feet |
-| Set up a heated waterer, or buy a spare | Hens need unfrozen water all day |
+| Set up a [heated waterer](/best/heated-chicken-waterers/), or buy a spare | Hens need unfrozen water all day |
 | Stock feed and grit | They may eat up to 25% more |
 | Repair the run roof and add a windbreak | Gives birds a dry place outdoors |
 | Inspect cords, outlets and heaters | Prevents fires and shocks |
