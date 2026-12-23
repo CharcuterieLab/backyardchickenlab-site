@@ -82,7 +82,7 @@ Penn State also suggests 1 inch of feeder space per chick in the first week, ris
 2. **Clean water,** refilled every day.
 3. **Full feeders.**
 4. **Dry bedding.** Remove wet spots, especially around the waterer.
-5. **Clean vents.** Many keepers check for droppings stuck to the vent, called pasty butt, and gently clean them off.
+5. **Clean vents.** Many keepers check for droppings stuck to the vent, called pasty butt, and gently clean them off. See [how to treat pasty butt](/chicks/pasty-butt/).
 6. **Full crops.** Penn State says crops should be full by the second day.
 7. **Behavior.** Penn State says failing to eat, drink or move normally signals a problem.
 
@@ -90,7 +90,7 @@ Wash your hands after every check. CDC says chicks can carry Salmonella even whe
 
 ## When does the brooder come out?
 
-Most chicks spend 6 to 8 weeks in the brooder, Arizona says, until they're fully feathered. See [when can chicks go outside](/chicks/when-can-chicks-go-outside/) for the move to the coop.
+Most chicks spend 6 to 8 weeks in the brooder, Arizona says, until they're fully feathered. See [when can chicks go outside](/chicks/when-can-chicks-go-outside/) for the move to the coop, and [raising chicks week by week](/chicks/chick-care-week-by-week/) for what changes along the way.
 
 ## Questions
 

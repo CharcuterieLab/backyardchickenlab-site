@@ -63,7 +63,7 @@ Based on Penn State's 5°F-a-week schedule. See [how to set up a brooder](/chick
 
 ## Mixing chicks with older hens
 
-Young birds are much smaller than adult hens, and normal pecking order can hurt them. We suggest:
+Young birds are much smaller than adult hens, and normal pecking order can hurt them. Our guide to [introducing new chickens to a flock](/chicks/introduce-new-chickens/) covers it step by step. In short, we suggest:
 
 - **Wait until they're close in size,** often around 8 weeks or later.
 - **Use a see-but-don't-touch setup first,** like a wire divider or a pen inside the run, for a week or two.
