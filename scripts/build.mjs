@@ -342,7 +342,10 @@ const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}"
 // ---------- article ----------
 function renderArticle(p) {
   const { fm } = p;
-  const { html: rawHtml, headings } = markdown(p.body);
+  // `layout: tool`: the first ::embed moves up under the short answer, at full width.
+  const toolLine = fm.layout === 'tool' ? (p.body.match(/^::embed .*$/m) || [''])[0] : '';
+  const toolHtml = toolLine ? markdown(toolLine).html : '';
+  const { html: rawHtml, headings } = markdown(toolLine ? p.body.replace(toolLine, '') : p.body);
   const html = rawHtml.replace(/%%PAGEURL%%/g, encodeURIComponent(abs(p.url))).replace(/%%ABS:([^%]+)%%/g, (m, u) => encodeURIComponent(abs(u)));
   const diagramImg = (p.body.match(/^::diagram\s+.*?src=([^;\s]+)/m) || [])[1] || '';
   const facts = (fm.facts || '').split('|').map((x) => x.split('=').map((s) => s.trim())).filter((x) => x.length === 2 && x[0]);
@@ -361,7 +364,9 @@ function renderArticle(p) {
       publisher: publisherRef,
     },
   ];
+  if (toolHtml) schema.push({ '@context': 'https://schema.org', '@type': 'WebApplication', name: pageTitle(p), url: abs(p.url), description: fm.description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: publisherRef });
   if (p.faqs.length) schema.push(faqSchema(p.faqs));
+  const heroHtml = p.image ? `<figure class="hero-img">${img(p.image, { alt: fm.imageAlt || 'Illustration: ' + pageTitle(p), sizes: '(max-width: 900px) 100vw, 860px', eager: !toolHtml })}<figcaption>Illustration</figcaption></figure>` : '';
   const body = `
 <div class="wrap article-head">
   ${crumbHtml(items)}
@@ -369,9 +374,10 @@ function renderArticle(p) {
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · ${fm.published && fm.published !== fm.updated ? `Published ${fmtDate(fm.published)} · ` : ''}Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
-  ${p.image ? `<figure class="hero-img">${img(p.image, { alt: fm.imageAlt || 'Illustration: ' + pageTitle(p), sizes: '(max-width: 900px) 100vw, 860px', eager: true })}<figcaption>Illustration</figcaption></figure>` : ''}
+  ${toolHtml ? '' : heroHtml}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
 </div>
+${toolHtml ? `<div class="wrap calc-wrap">${toolHtml}${heroHtml}</div>` : ''}
 <div class="wrap article-grid">
   ${headings.length > 2 ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong>${headings.map((h) => `<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
   <article class="prose">

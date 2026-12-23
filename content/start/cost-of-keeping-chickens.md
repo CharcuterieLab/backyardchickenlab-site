@@ -11,7 +11,7 @@ facts: Up-front cost=Several hundred to $1,000+ | Biggest startup cost=Coop and 
 related: /start/how-many-chickens-to-start-with/, /start/chicken-supplies-checklist/, /coops/chicken-coop-size/
 sources: University of Maryland Extension: Backyard Layer Flock Economics (FS-2025-0783)|https://www.extension.umd.edu/resource/backyard-layer-flock-economics-how-much-does-it-cost-you-produce-dozen-eggs-fs-2025-0783; NC State Extension: Keeping Garden Chickens|https://content.ces.ncsu.edu/keeping-garden-chickens-in-north-carolina; Alabama Extension: Feeding the Laying Hen|https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/; Extension Foundation: Regulations for Urban Chickens|https://poultry.extension.org/articles/poultry-management/urban-poultry/developing-regulations-for-keeping-urban-chickens/; Oregon State Extension: How to Feed Your Laying Hens|https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens; City of Ann Arbor, MI: Chicken Permit|https://a2gov.org/media/ixxnpw4f/chicken-permit-application-revised-2025.pdf
 ---
-The best public budget we found is from University of Maryland Extension, updated in August 2026. It follows 10 hens for three years and lists every cost, so you can swap in your own prices.
+The best public budget we found is from University of Maryland Extension, updated in August 2026. It follows 10 hens for three years and lists every cost, so you can swap in your own prices. Our [feed and egg cost calculator](/tools/chicken-feed-calculator/) does the math for you.
 
 ## The Maryland budget for 10 hens
 

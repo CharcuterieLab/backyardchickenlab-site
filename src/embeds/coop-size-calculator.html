@@ -1,0 +1,138 @@
+<link rel="stylesheet" href="/assets/tools.css?v=1">
+<section class="calc" id="coop-calc" aria-label="Coop and run size calculator">
+  <form class="calc-in" onsubmit="return false">
+    <h2>Your flock</h2>
+    <div class="calc-field">
+      <label class="calc-label" for="cc-hens">How many chickens?</label>
+      <div class="stepper"><button type="button" data-step="-1" aria-label="One fewer chicken">&minus;</button><input type="number" id="cc-hens" min="1" max="50" step="1" value="6" inputmode="numeric"><button type="button" data-step="1" aria-label="One more chicken">+</button></div>
+      <p class="hint" id="cc-hens-hint">Count grown birds, including any you plan to add later.</p>
+    </div>
+    <fieldset>
+      <legend>Bird size</legend>
+      <div class="opts">
+        <label><input type="radio" name="cc-size" value="bantam"><span>Bantam</span></label>
+        <label><input type="radio" name="cc-size" value="standard" checked><span>Standard</span></label>
+        <label><input type="radio" name="cc-size" value="large"><span>Large</span></label>
+      </div>
+      <p class="hint">Mixed flock? Choose the size of your biggest birds. Brahmas and Jersey Giants are large.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Will they have an outdoor run?</legend>
+      <div class="opts">
+        <label><input type="radio" name="cc-run" value="yes" checked><span>Yes</span></label>
+        <label><input type="radio" name="cc-run" value="no"><span>No, coop only</span></label>
+      </div>
+    </fieldset>
+  </form>
+  <div class="calc-out">
+    <h2>What to build</h2>
+    <div id="cc-results" aria-live="polite" aria-atomic="true"></div>
+    <svg class="plan" id="cc-plan" role="img" aria-label="Floor plan"></svg>
+    <p class="hint" id="cc-plan-note"></p>
+  </div>
+  <div class="calc-check">
+    <h3>Check a coop you're looking at</h3>
+    <p>Enter the inside floor size. Leave out nest boxes and any attached run.</p>
+    <div class="pair">
+      <div><label class="calc-label" for="cc-l">Length (feet)</label><input type="number" id="cc-l" min="0" max="100" step="any" inputmode="decimal" placeholder="4"></div>
+      <div><label class="calc-label" for="cc-w">Width (feet)</label><input type="number" id="cc-w" min="0" max="100" step="any" inputmode="decimal" placeholder="3"></div>
+    </div>
+    <p class="verdict" id="cc-check" aria-live="polite">Fill in both boxes to see how many birds it fits.</p>
+  </div>
+</section>
+<noscript><p>The calculator needs JavaScript. The chart below has the same numbers for 3 to 12 hens.</p></noscript>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // Square feet and inches per bird: [low, high]. Sources are on the page under "Where the numbers come from".
+  var SIZE = {
+    bantam: { coop: [2, 3], run: [4, 4], roost: [4, 4], name: 'bantam' },
+    standard: { coop: [3, 4], run: [8, 10], roost: [8, 10], name: 'standard hen' },
+    large: { coop: [4, 5], run: [10, 10], roost: [10, 12], name: 'large hen' }
+  };
+  var NO_RUN = [8, 10];
+  var picked = function (n) { return document.querySelector('input[name="' + n + '"]:checked').value; };
+  var range = function (a, b, unit) { return (a === b ? a : a + ' to ' + b) + ' ' + unit; };
+  var plural = function (n, one, many) { return n + ' ' + (n === 1 ? one : many); };
+  // Smallest whole-foot rectangle that covers the area and is no more than twice as long as it is wide.
+  function rect(area) {
+    var best = null;
+    for (var a = 1; a <= 40; a++) for (var b = a; b <= 2 * a; b++) {
+      if (a * b < area) continue;
+      if (!best || a * b < best[0] * best[1] || (a * b === best[0] * best[1] && b - a < best[1] - best[0])) best = [a, b];
+    }
+    return best;
+  }
+  // Bars of 5 ft or less, all the same length.
+  function bars(inches) {
+    var n = Math.ceil(inches / 60), ft = Math.ceil(inches / n / 12);
+    return n === 1 ? 'one ' + ft + ' ft bar' : n + ' bars, ' + ft + ' ft each';
+  }
+  function row(k, v) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>'; }
+  function plan(c, r, boxes, n) {
+    var gap = r ? 1.5 : 0, nest = 1.4;
+    var w = nest + c[0] + (r ? gap + r[0] : 0), h = Math.max(c[1], r ? r[1] : 0, boxes);
+    // Short, wide drawing: lay the long sides flat when that fits the box better.
+    var s = Math.min(380 / w, 250 / h), W = 400, H = h * s + 20;
+    var x = (W - w * s) / 2, y = 10, o = '';
+    var fs = function (rw, rh) { return Math.max(11, Math.min(20, rw * s / 4, rh * s / 3)); };
+    var box = function (bx, bw, bh, fill, stroke, label) {
+      var g = '<rect x="' + bx + '" y="' + y + '" width="' + bw * s + '" height="' + bh * s + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="3"/>', i;
+      for (i = 1; i < bw; i++) g += '<path d="M' + (bx + i * s) + ' ' + y + 'v' + bh * s + '" stroke="' + stroke + '" stroke-opacity=".18"/>';
+      for (i = 1; i < bh; i++) g += '<path d="M' + bx + ' ' + (y + i * s) + 'h' + bw * s + '" stroke="' + stroke + '" stroke-opacity=".18"/>';
+      return g + '<text x="' + (bx + bw * s / 2) + '" y="' + (y + bh * s / 2 + 5) + '" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="' + fs(bw, bh) + '" fill="#2A1E17">' + label + '</text>';
+    };
+    for (var i = 0; i < boxes; i++) o += '<rect x="' + (x + (nest - 1) * s) + '" y="' + (y + i * s) + '" width="' + s + '" height="' + s + '" fill="#F2B33D" stroke="#2A1E17" stroke-width="1.5"/>';
+    o += box(x + nest * s, c[0], c[1], '#F7EBE1', '#8F2D26', 'Coop');
+    if (r) o += box(x + (nest + c[0] + gap) * s, r[0], r[1], '#EEF1E4', '#5F7350', 'Run');
+    var el = $('cc-plan');
+    el.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    el.setAttribute('aria-label', 'Floor plan to scale for ' + plural(n, 'chicken', 'chickens') + ': coop ' + c[0] + ' by ' + c[1] + ' feet' + (r ? ', run ' + r[0] + ' by ' + r[1] + ' feet' : '') + ', ' + plural(boxes, 'nest box', 'nest boxes'));
+    el.innerHTML = o;
+    $('cc-plan-note').textContent = 'Drawn to scale: each square is 1 foot. Gold squares are nest boxes, shown outside the coop wall so they don\'t use up floor.';
+  }
+  function update() {
+    var raw = Number($('cc-hens').value), ok = raw >= 1 && raw <= 50 && raw % 1 === 0;
+    $('cc-hens').setAttribute('aria-invalid', ok ? 'false' : 'true');
+    $('cc-hens-hint').textContent = ok ? (raw < 3 ? 'Chickens are flock animals. University of Arizona Extension calls three the minimum.' : 'Count grown birds, including any you plan to add later.') : 'Enter a whole number from 1 to 50.';
+    var s = SIZE[picked('cc-size')], run = picked('cc-run') === 'yes', per = run ? s.coop : NO_RUN;
+    $('cc-plan').style.display = $('cc-plan-note').style.display = ok ? '' : 'none';
+    if (!ok) $('cc-results').innerHTML = '<p>Enter your flock size to see results.</p>';
+    if (ok) {
+      var n = raw, c = rect(n * per[1]), r = run ? rect(n * s.run[1]) : null, boxes = Math.ceil(n / 4), penn = n <= 4 ? 2 : 2 + Math.ceil((n - 4) / 4);
+      var lo = n * s.roost[0], hi = n * s.roost[1];
+      var out = '<dl class="big"><div><dt>Coop floor</dt><dd>' + range(n * per[0], n * per[1], 'sq ft') + '<small>such as ' + c[0] + ' x ' + c[1] + ' ft</small></dd></div>';
+      if (run) out += '<div><dt>Outdoor run</dt><dd>' + range(n * s.run[0], n * s.run[1], 'sq ft') + '<small>such as ' + r[0] + ' x ' + r[1] + ' ft</small></dd></div>';
+      out += '</dl><dl class="rows">' +
+        row('Nest boxes', boxes + (penn !== boxes ? ' (' + penn + ' if you have room)' : '')) +
+        row('Total roost length', range(lo, hi, 'in.')) +
+        row('Roost layout', bars(hi)) +
+        row('Space per bird', range(per[0], per[1], 'sq ft') + ' inside' + (run ? ', ' + range(s.run[0], s.run[1], 'sq ft') + ' outside' : '')) +
+        '</dl>';
+      $('cc-results').innerHTML = out;
+      plan(c, r, boxes, n);
+    }
+    check(per, s, run);
+  }
+  function check(per, s, run) {
+    var l = parseFloat($('cc-l').value), w = parseFloat($('cc-w').value), el = $('cc-check');
+    if (!(l > 0 && w > 0)) { el.textContent = 'Fill in both boxes to see how many birds it fits.'; return; }
+    var area = l * w, good = Math.floor(area / per[1] + 1e-9), max = Math.floor(area / per[0] + 1e-9), sq = Math.round(area * 10) / 10;
+    var kind = (s.name === 'bantam' ? 'bantam' : s.name) , many = kind + 's', tail = run ? ' with a run' : ' with no run';
+    if (max < 1) el.innerHTML = '<strong>Too small.</strong> ' + sq + ' sq ft is less than one ' + kind + ' needs' + tail + '.';
+    else if (good < 1) el.innerHTML = '<strong>One ' + kind + ' at the most.</strong> That is ' + sq + ' sq ft' + tail + '.';
+    else el.innerHTML = '<strong>Comfortable for ' + plural(good, kind, many) + (max > good ? ', ' + max + ' at the most' : '') + '.</strong> That is ' + sq + ' sq ft of floor' + tail + '.';
+  }
+  var root = $('coop-calc');
+  root.addEventListener('input', update);
+  root.addEventListener('change', update);
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-step]');
+    if (!b) return;
+    var f = $('cc-hens');
+    f.value = Math.min(50, Math.max(1, (parseInt(f.value, 10) || 0) + Number(b.getAttribute('data-step'))));
+    update();
+  });
+  update();
+})();
+</script>

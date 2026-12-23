@@ -41,7 +41,7 @@ We converted Maryland's and Minnesota's totals to a daily figure. A quarter poun
 
 Our math at 1/4 pound per hen per day. Add about a third if you use NC State's 1/3 pound figure.
 
-**To budget,** multiply your monthly pounds by the price per pound of your feed. For example, 30 pounds a month from a $25, 50-pound bag costs about $15 a month. See [the cost of keeping chickens](/start/cost-of-keeping-chickens/).
+**To budget,** multiply your monthly pounds by the price per pound of your feed. For example, 30 pounds a month from a $25, 50-pound bag costs about $15 a month. The [feed and egg cost calculator](/tools/chicken-feed-calculator/) does this for your flock and bag price. See also [the cost of keeping chickens](/start/cost-of-keeping-chickens/).
 
 ## How much chicks and pullets eat
 

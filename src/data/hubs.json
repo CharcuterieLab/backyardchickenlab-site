@@ -470,10 +470,10 @@
     "slug": "tools",
     "nav": "Tools",
     "name": "Tools",
-    "title": "Free Chicken Calculators: Coop Size and Feed",
+    "title": "Free Chicken Calculators: Coop Size, Feed and Egg Cost",
     "h1": "Chicken-keeping tools",
-    "intro": "Free calculators for coop size and feed, built on extension guidelines.",
-    "description": "Free backyard chicken calculators: work out the coop and run size your flock needs and how much feed to buy.",
+    "intro": "Free calculators for coop size, feed and egg cost, built on extension guidelines.",
+    "description": "Free backyard chicken calculators: work out the coop and run size your flock needs, how much feed to buy and what your eggs cost.",
     "clusters": [
       {
         "id": "calculators",

@@ -1,0 +1,47 @@
+/* Calculators (src/embeds/*.html). Kept out of site.css because /assets/ is cached for a year:
+   when you change this file, raise the ?v= number in each embed. */
+.calc-wrap { padding-top: 24px; }
+.calc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--white); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: 0 6px 24px rgba(42, 30, 23, 0.06); }
+.calc-in { background: var(--tint); padding: 26px; }
+.calc-out { padding: 26px; min-width: 0; }
+.calc h2 { font-size: 24px; margin: 0 0 16px; }
+.calc h3 { font-size: 18px; margin: 24px 0 8px; }
+.calc p { color: var(--ink-2); margin: 0 0 12px; }
+.calc fieldset { border: 0; padding: 0; margin: 0 0 20px; min-width: 0; }
+.calc legend, .calc .calc-label { display: block; padding: 0; margin: 0 0 6px; font-weight: 700; font-size: 15px; }
+.calc-field { margin: 0 0 18px; }
+.calc .hint { font-size: 13.5px; color: var(--muted); margin: 5px 0 0; line-height: 1.45; }
+.calc input[type="number"], .calc select { font: inherit; font-size: 16px; color: var(--ink); width: 100%; min-height: 46px; padding: 9px 12px; border: 1.5px solid #A8917E; border-radius: 10px; background: var(--white); }
+.calc input:focus-visible, .calc select:focus-visible, .calc button:focus-visible, .calc summary:focus-visible, .calc .opts input:focus-visible + span { outline: 3px solid var(--yolk); outline-offset: 2px; }
+.calc input[aria-invalid="true"] { border-color: var(--barn); border-width: 2px; }
+.calc .stepper { display: flex; gap: 8px; max-width: 230px; }
+.calc .stepper input { text-align: center; font-weight: 700; font-size: 20px; }
+.calc .stepper button { flex: 0 0 46px; min-height: 46px; border: 0; border-radius: 10px; background: var(--barn); color: var(--white); font: inherit; font-size: 22px; font-weight: 700; cursor: pointer; }
+.calc .stepper button:hover { background: var(--barn-dark); }
+.calc .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.calc .opts label { position: relative; cursor: pointer; }
+.calc .opts input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.calc .opts span { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1.5px solid #A8917E; border-radius: 999px; background: var(--white); font-size: 15px; font-weight: 600; }
+.calc .opts input:checked + span { background: var(--barn); border-color: var(--barn); color: var(--white); }
+.calc .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+.calc .money { position: relative; }
+.calc .money::before { content: '$'; position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.calc .money input { padding-left: 26px; }
+.calc .big { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.calc .big div { background: var(--yolk-soft); border-radius: 14px; padding: 14px 16px; }
+.calc .big dt { font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.calc .big dd { margin: 2px 0 0; font-family: var(--display); font-weight: 800; font-size: 28px; line-height: 1.15; }
+.calc .big dd small { display: block; font-family: var(--body); font-weight: 500; font-size: 14px; line-height: 1.4; color: var(--ink-2); margin-top: 4px; }
+.calc .rows { margin: 0; }
+.calc .rows div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15.5px; }
+.calc .rows dt { color: var(--ink-2); }
+.calc .rows dd { margin: 0; font-weight: 700; text-align: right; }
+.calc .verdict { background: var(--tint); border-radius: 12px; padding: 14px 16px; margin: 16px 0 0; }
+.calc .plan { display: block; width: 100%; height: auto; max-height: 320px; margin: 4px 0 6px; }
+.calc details { background: transparent; border: 0; border-top: 1px solid #D8C8B8; padding: 14px 0 0; margin: 0; }
+.calc summary { font-size: 15.5px; font-weight: 700; margin-bottom: 12px; }
+.calc-check { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 26px; }
+.calc-check h3 { margin-top: 0; font-size: 20px; }
+.calc-check .pair { max-width: 420px; }
+@media (max-width: 860px) { .calc { grid-template-columns: minmax(0, 1fr); } .calc-in, .calc-out, .calc-check { padding: 20px; } }
+@media print { .calc { display: block; } .calc-in { background: none; } }

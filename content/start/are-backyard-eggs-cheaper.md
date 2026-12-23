@@ -37,6 +37,8 @@ Only the 10-hen flock beats the average store price, and only once the setup is 
 
 ## Work out your own number
 
+The quick way is our [feed and egg cost calculator](/tools/chicken-feed-calculator/). To do it by hand:
+
 1. Add up the coop, equipment and birds.
 2. Divide by the number of years you expect to use them.
 3. Add one year of feed, bedding and electricity.

@@ -24,7 +24,7 @@ Count only the floor the hens can walk on. Nest boxes and the space under an out
 | 10 | 30 to 40 sq ft | 5 x 8 ft | 80 to 100 sq ft |
 | 12 | 36 to 48 sq ft | 6 x 8 ft | 96 to 120 sq ft |
 
-The example sizes use the roomier 4 square feet per hen.
+The example sizes use the roomier 4 square feet per hen. For another flock size, or to check a coop you're looking at, use the [coop and run size calculator](/tools/coop-size-calculator/).
 
 ## What different extension sources say
 

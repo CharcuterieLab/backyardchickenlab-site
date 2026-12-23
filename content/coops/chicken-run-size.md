@@ -11,7 +11,7 @@ facts: Target=8 to 10 sq ft per hen | Lowest extension minimum=4 to 5 sq ft | 4 
 related: /coops/chicken-coop-size/, /coops/hardware-cloth-vs-chicken-wire/, /coops/predator-proof-chicken-coop/
 sources: Extension Foundation: Space Allowances|https://poultry.extension.org/articles/getting-started-with-small-and-backyard-poultry/housing-for-small-and-backyard-poultry-flocks/space-allowances-in-housing-for-small-and-backyard-poultry-flocks/; University of Maryland Extension: Housing Requirements|https://extension.umd.edu/resource/housing-requirements; NC State Extension: Keeping Garden Chickens|https://content.ces.ncsu.edu/keeping-garden-chickens-in-north-carolina; Oregon State Extension: Backyard Chicken Coop Design|https://extension.oregonstate.edu/catalog/pub/ec-1644-backyard-chicken-coop-design
 ---
-Run space is separate from [coop space](/coops/chicken-coop-size/). A flock needs both, and one doesn't cancel out the other.
+Run space is separate from [coop space](/coops/chicken-coop-size/). A flock needs both, and one doesn't cancel out the other. The [coop and run size calculator](/tools/coop-size-calculator/) works out both for your flock.
 
 ## Run size chart
 
