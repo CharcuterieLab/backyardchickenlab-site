@@ -79,7 +79,7 @@ Contact your state wildlife agency or USDA Wildlife Services before trapping any
 
 ### Does an electric fence work?
 
-The Extension Foundation says movable electric fencing is effective against ground predators, particularly for flocks on pasture. It won't stop hawks or owls.
+The Extension Foundation says movable electric fencing is effective against ground predators, particularly for flocks on pasture. It won't stop hawks or owls. For ready-made runs and dig barriers, see [best chicken runs and fencing](/best/chicken-runs/).
 
 ### Do I need wire under the whole run?
 

@@ -79,7 +79,7 @@ It's far stronger than chicken wire, but loose staples or a weak door can still 
 
 ### Is welded wire fencing good enough?
 
-It depends on the opening size. Larger openings may stop a dog but still let a raccoon reach in or a rat walk through. Add smaller mesh over it.
+It depends on the opening size. Larger openings may stop a dog but still let a raccoon reach in or a rat walk through. Add smaller mesh over it. Our [chicken run guide](/best/chicken-runs/) shows the mesh sizes on popular runs.
 
 ### How long does hardware cloth last?
 

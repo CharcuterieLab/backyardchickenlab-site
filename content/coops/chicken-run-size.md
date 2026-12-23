@@ -48,7 +48,7 @@ The Extension Foundation warns that a small run quickly loses all its plants and
 
 ## Shape and height
 
-A long, narrow run is easier to roof, and NC State recommends that shape for exactly this reason. Its sample plan extends at least 6 feet from the coop, with enough height to stand up inside. You'll be in there to clean, so a run you can walk into is worth the extra mesh.
+A long, narrow run is easier to roof, and NC State recommends that shape for exactly this reason. Its sample plan extends at least 6 feet from the coop, with enough height to stand up inside. You'll be in there to clean, so a run you can walk into is worth the extra mesh. We compare three in [best chicken runs](/best/chicken-runs/).
 
 ## Keep predators out
 

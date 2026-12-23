@@ -56,7 +56,7 @@ This is the week that needs you most.
 
 - **Lower the heat to 85°F, then 80°F.**
 - **Move up to 3/4 square foot each** during this stretch.
-- **Add feeder space.** Minnesota Extension says to allow 2 inches per chick from 2 weeks old.
+- **Add feeder space.** Minnesota Extension says to allow 2 inches per chick from 2 weeks old. See [chick feeders compared](/best/chick-feeders-waterers/).
 - **Keep the litter dry.** Mississippi State Extension says coccidiosis, a serious gut disease, can strike any time after 2 weeks and needs damp litter to spread.
 - **Know the early signs of coccidiosis:** bloody or blackened droppings, ruffled feathers, low energy, and eating or drinking less. Call a vet the same day.
 

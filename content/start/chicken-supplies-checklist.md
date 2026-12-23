@@ -19,7 +19,7 @@ If you're buying pullets or laying hens, skip the chick list completely. If you'
 - **Brooder.** A box with solid sides that keeps out drafts and pets. NC State Extension says 2 by 3 feet and 18 inches deep holds 25 chicks.
 - **Heat source.** University of Arizona Extension strongly discourages heat lamps and calls brooder plates and heat panels much safer.
 - **Bedding.** Wood shavings or another dry, absorbent material.
-- **Chick feeder.** Allow 1 inch of trough per chick at first, then 2 inches after two weeks.
+- **[Chick feeder](/best/chick-feeders-waterers/).** Allow 1 inch of trough per chick at first, then 2 inches after two weeks.
 - **Chick waterer.** Use one with a narrow trough. Arizona warns that very young chicks can drown in a surprisingly small container.
 - **Chick grit**, only if they eat anything besides starter feed.
 
@@ -67,7 +67,7 @@ Feed goes last for a reason: Oregon State says to store it for no more than two 
 
 ### Can I use the same feeder for chicks and hens?
 
-Usually not. Chicks need a shallow trough, while adult feeders should sit level with the birds' backs to cut spills.
+Usually not. Chicks need a shallow trough, while adult feeders should sit level with the birds' backs to cut spills. See the [best chicken feeders](/best/chicken-feeders/).
 
 ### Do I need a heat lamp for grown chickens?
 

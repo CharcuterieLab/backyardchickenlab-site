@@ -71,7 +71,7 @@ Wasted feed can easily cost more than the treats you skip.
 2. **Choose pellets or crumbles.** Maryland says pelleted feed reduces waste because birds can't pick out favorite pieces.
 3. **Don't overfill.** Fill feeders partway so birds don't flick feed out.
 4. **Keep feed dry.** Maryland says not to store bags on concrete, which wicks moisture. Use a lidded can or a pallet.
-5. **Stop rodents.** Rats and mice eat and spoil feed. A covered feeder that's put away at night helps.
+5. **Stop rodents.** Rats and mice eat and spoil feed. A covered feeder that's put away at night helps. See the [best chicken feeders](/best/chicken-feeders/) for no-waste and rat-resistant types.
 6. **Buy fresh.** Maryland notes nutrients in feed break down during long storage. Buy what you'll use in a month or two.
 
 ## When hens eat more or less
